@@ -11,25 +11,16 @@ const vsImage = document.querySelector(".center img");
 let humanScore = 0;
 let computerScore = 0;
 const turn = (choice) => {
-  //   console.log(choice);
-
   const computerChoice = computerChoicer();
-  //   console.log(choice, computerChoice);
-  if (choice === "rock" && computerChoice === "scissors") {
-    // console.log("user Win");
+
+  // if (choice === "rock" && computerChoice === "scissors") ||
+  // (choice === "scissors" && computerChoice === "paper") ||
+  // (choice === "paper" && computerChoice === "rock")
+  {
     humanScore++;
     userScore.innerText = humanScore;
   }
-  if (choice === "scissors" && computerChoice === "scissors") {
-    // console.log("user Win");
-    humanScore++;
-    userScore.innerText = humanScore;
-  }
-  if (choice === "paper" && computerChoice === "rock") {
-    // console.log("user Win");
-    humanScore++;
-    userScore.innerText = humanScore;
-  }
+
   if (computerChoice === "rock" && choice === "scissors") {
     // console.log("computer Win");
     computerScore++;
